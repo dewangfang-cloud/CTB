@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing:border-box;
+            margin:0;
+            padding:0;
+            font-family:"PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+        body{
+            background-color: rgb(167, 204, 230);
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            min-height:100vh;
+        }
+        .button-group{
+            display: flex;
+            gap:20px;
+            padding:40px;
+            background-color: rgb(195, 219, 241);
+            border-radius: 24px;
+            box-shadow:0 4px 20px rgba(0, 0, 0, 0.05)
+        }
+        .btn{
+            background-color: rgb(182, 186, 194);
+            color:#FFFFFF;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size:16px;
+            font-weight:500;
+            transition:all 0.3 ease;
+            border:none;
+            cursor:pointer;
+        }
+        .btn:hover{
+            background-color: azure;
+            transform:translateY(-3px);
+            box-shadow:0 4px 12px rgba(0,0,0,0.15);
+        }
+        .btn:active{
+            transform: translateY(0);
+        }
+   
+    </style>
+</head>
+<body>
+    <div class="button-group">
+        <a href="mother.html" class="btn">mother</a>
+        <a href="family.html" class="btn">child</a>
+        <a href="family.html" class="btn">father</a>
+    </div>
+</body>
+</html>
